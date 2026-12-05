@@ -2,7 +2,7 @@
 
 A small social feed built with HTML, Bootstrap 5 and plain JavaScript, on top of the public [Tarmeez Academy API](https://tarmeezacademy.com).
 
-**Live:** [elimr-social-app.netlify.app](https://elimr-social-app.netlify.app)
+**Live:** [1ismailibrahim.github.io/social-web-app](https://1ismailibrahim.github.io/social-web-app/) (also on [Netlify](https://elimr-social-app.netlify.app))
 
 ![Feed](docs/feed.webp)
 
